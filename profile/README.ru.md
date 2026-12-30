@@ -19,7 +19,7 @@
   <td>
     <strong><a href="https://github.com/triltalabs/NoThanks365">NoThanks365</a></strong> &nbsp; Windows 11 · PowerShell · MIT
     <p>Уберите рекомендации из «Пуска», настройте Проводник или удалите ненужные приложения. Перед применением можно проверить план, а потом отменить отдельные изменения. Например, вернуть «Галерею» и оставить «Главную» скрытой.</p>
-    <a href="https://github.com/triltalabs/NoThanks365/blob/main/README.ru.md"><strong>Как начать →</strong></a> &nbsp; · &nbsp; <a href="https://github.com/triltalabs/NoThanks365">Исходный код</a> &nbsp; · &nbsp; <a href="https://github.com/triltalabs/NoThanks365/issues">Сообщить об ошибке</a>
+    <a href="https://github.com/triltalabs/NoThanks365/blob/main/README.ru.md#запуск-одной-командой"><strong>Одна команда PowerShell</strong></a> &nbsp; · &nbsp; <a href="https://github.com/triltalabs/NoThanks365/releases/latest/download/NoThanks365.zip">Скачать ZIP</a> &nbsp; · &nbsp; <a href="https://github.com/triltalabs/NoThanks365">Исходный код</a> &nbsp; · &nbsp; <a href="https://github.com/triltalabs/NoThanks365/issues">Сообщить об ошибке</a>
   </td>
 </tr>
 </table>

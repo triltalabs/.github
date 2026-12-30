@@ -19,7 +19,7 @@
   <td>
     <strong><a href="https://github.com/triltalabs/NoThanks365">NoThanks365</a></strong> &nbsp; Windows 11 · PowerShell · MIT
     <p>Hide Start menu suggestions, tidy up File Explorer or remove unused apps. Preview every change and undo just the ones you want. For example, bring Gallery back without restoring Home.</p>
-    <a href="https://github.com/triltalabs/NoThanks365#readme"><strong>Get started →</strong></a> &nbsp; · &nbsp; <a href="https://github.com/triltalabs/NoThanks365/blob/main/README.ru.md">Инструкция на русском</a> &nbsp; · &nbsp; <a href="https://github.com/triltalabs/NoThanks365/issues">Report an issue</a>
+    <a href="https://github.com/triltalabs/NoThanks365#one-command-launch"><strong>One PowerShell command</strong></a> &nbsp; · &nbsp; <a href="https://github.com/triltalabs/NoThanks365/releases/latest/download/NoThanks365.zip">Download ZIP</a> &nbsp; · &nbsp; <a href="https://github.com/triltalabs/NoThanks365/blob/main/README.ru.md">Инструкция на русском</a> &nbsp; · &nbsp; <a href="https://github.com/triltalabs/NoThanks365/issues">Report an issue</a>
   </td>
 </tr>
 </table>
